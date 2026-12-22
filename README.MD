@@ -27,11 +27,6 @@ Desarrollar un sistema que permita registrar, consultar y administrar personajes
 
 Se utilizaron consultas con INNER JOIN y vistas para relacionar información de distintas tablas y generar reportes.
 
-## Capturas de pantalla
-
-### Menú principal
-
-
 
 ### Registro de personajes
 
