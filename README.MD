@@ -31,11 +31,11 @@ Se utilizaron consultas con INNER JOIN y vistas para relacionar información de d
 
 ### Menú principal
 
-![Menú Principal - Brawl Stars](./screenshots/menu_principal.png)
+![Menú Principal - Brawl Stars](C:\Users\joseo\Source\Repos\Proyecto_BrawlStars_DANIEL\screenshots\menu_principal.png)
 
 ### Registro de personajes
 
-![Registro de Personajes - Brawl Stars](./screenshots/registro_personajes.png)
+![Registro de Personajes - Brawl Stars](C:\Users\joseo\Source\Repos\Proyecto_BrawlStars_DANIEL\screenshots\registro_personajes.png)
 
 ## Estado del proyecto
 
@@ -46,3 +46,4 @@ Finalizado.
 José Daniel Ojeda Torres
 
 Proyecto académico individual, desarrollado con fines educativos y sin relación oficial con Supercell.
+
