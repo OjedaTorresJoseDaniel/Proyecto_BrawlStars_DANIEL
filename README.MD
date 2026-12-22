@@ -1,21 +1,21 @@
-# Catálogo de personajes de Brawl Stars
+# CatÃ¡logo de personajes de Brawl Stars
 
-Aplicación de escritorio desarrollada en C# con Windows Forms y SQL Server, inspirada en el videojuego Brawl Stars.
+AplicaciÃ³n de escritorio desarrollada en C# con Windows Forms y SQL Server, inspirada en el videojuego Brawl Stars.
 
 ## Objetivo
 
-Desarrollar un sistema que permita registrar, consultar y administrar personajes y sus características, aplicando conocimientos de programación y bases de datos relacionales.
+Desarrollar un sistema que permita registrar, consultar y administrar personajes y sus caracterÃ­sticas, aplicando conocimientos de programaciÃ³n y bases de datos relacionales.
 
 ## Funcionalidades
 
 - Registro y consulta de personajes.
-- Administración de gadgets.
-- Administración de habilidades estelares.
-- Asignación de refuerzos.
-- Gestión de características de los personajes.
-- Generación e impresión de reportes.
+- AdministraciÃ³n de gadgets.
+- AdministraciÃ³n de habilidades estelares.
+- AsignaciÃ³n de refuerzos.
+- GestiÃ³n de caracterÃ­sticas de los personajes.
+- GeneraciÃ³n e impresiÃ³n de reportes.
 
-## Tecnologías utilizadas
+## TecnologÃ­as utilizadas
 
 - C#
 - Windows Forms
@@ -25,17 +25,16 @@ Desarrollar un sistema que permita registrar, consultar y administrar personajes
 
 ## Base de datos
 
-Se utilizaron consultas con INNER JOIN y vistas para relacionar información de distintas tablas y generar reportes.
+Se utilizaron consultas con INNER JOIN y vistas para relacionar informaciÃ³n de distintas tablas y generar reportes.
 
 ## Capturas de pantalla
 
-### Menú principal
+### MenÃº principal
 
-![Menú Principal - Brawl Stars](C:\Users\joseo\Source\Repos\Proyecto_BrawlStars_DANIEL\screenshots\menu_principal.png)
+
 
 ### Registro de personajes
 
-![Registro de Personajes - Brawl Stars](C:\Users\joseo\Source\Repos\Proyecto_BrawlStars_DANIEL\screenshots\registro_personajes.png)
 
 ## Estado del proyecto
 
@@ -43,7 +42,7 @@ Finalizado.
 
 ## Autor
 
-José Daniel Ojeda Torres
+JosÃ© Daniel Ojeda Torres
 
-Proyecto académico individual, desarrollado con fines educativos y sin relación oficial con Supercell.
+Proyecto acadÃ©mico individual, desarrollado con fines educativos y sin relaciÃ³n oficial con Supercell.
 
