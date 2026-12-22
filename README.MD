@@ -31,7 +31,11 @@ Se utilizaron consultas con INNER JOIN y vistas para relacionar información de d
 
 ### Menú principal
 
+![Menú Principal - Brawl Stars](https://raw.githubusercontent.com/OjedaTorresJoseDaniel/Proyecto_BrawlStars_DANIEL/main/screenshots/menu_principal.png)
+
 ### Registro de personajes
+
+![Registro de Personajes - Brawl Stars](https://raw.githubusercontent.com/OjedaTorresJoseDaniel/Proyecto_BrawlStars_DANIEL/main/screenshots/registro_personajes.png)
 
 ## Estado del proyecto
 
